@@ -23,4 +23,4 @@ repo_name: "TBD"
 repo: ucsb-cs156-f26/proj-dining-f26-06
 owner: ucsb-cs156-f26
 repo_name: proj-dining-f26-06
-pull_requests: []
+pull_requests: [{"author":{"id":"U_kgDOCMLbkw","is_bot":false,"login":"annagornyitzki","name":"Anna Gornyitzki"},"backend":false,"frontend":true,"frontendSrc":true,"headRefName":"ag-footer-mutation-fix","number":53,"title":"Use space constant in Footer to fix surviving Stryker mutant","url":"https://github.com/ucsb-cs156-f26/proj-dining-f26-06/pull/53"}]
